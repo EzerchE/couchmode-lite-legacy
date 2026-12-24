@@ -164,10 +164,9 @@ Windows 11 machine.
 
 ## Support
 
-CouchMode Lite is free and open source. If it makes your gaming setup nicer, you can
-support development:
+This legacy repository remains archived. Optional contributions support EzerchE's current projects; they do not restart maintenance of CouchMode Lite:
 
-- [GitHub Sponsors](https://github.com/sponsors/EzerchE)
+- [Support development](https://donate.ezerche.com)
 
 ## Disclaimer
 
